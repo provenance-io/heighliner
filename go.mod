@@ -3,7 +3,7 @@ module github.com/strangelove-ventures/heighliner
 go 1.23.0
 
 require (
-	github.com/docker/cli v27.3.1+incompatible
+	github.com/docker/cli v29.2.0+incompatible
 	github.com/docker/docker v27.3.1+incompatible
 	github.com/go-git/go-billy/v5 v5.6.2
 	github.com/go-git/go-git/v5 v5.16.0
